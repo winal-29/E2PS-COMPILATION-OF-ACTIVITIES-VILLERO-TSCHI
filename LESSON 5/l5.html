@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VILLERO Lesson 5</title>
+</head>
+<body>
+    <script>
+
+        //1
+        let arr = ["Lady", "Fiona", "Ylaiza", "Ashley", "Byron", "Felix", "Mark Dave", "Marykate", "Gladys", "Calvin"]
+        for (i=0; i<arr.length; i++) {
+            document.write(`${i+1}. ${arr[i]} <br>`)
+        }
+        document.write("<br>")
+        
+        //2
+        for (i=1; i<arr.length; i+=2) {
+            document.write(`${i+1}. ${arr[i]} <br>`)
+        }
+
+        //3
+        let sum = 0;
+        let num
+        for (i=0; i<10; i++) {
+            num = Number(prompt("Enter number: "))
+            sum += num
+        }
+
+        let average = sum/10
+        document.write(`<br>Sum: ${sum}<br>`)
+        document.write(`Average: ${average}<br>`)
+
+        //4
+
+        let number
+        let numbers = []
+        for (i=0; i<10; i++) {
+            number = Number(prompt("Enter number: "))
+            numbers.push(number)
+        }
+
+        document.write("<br>")
+
+        for (i=0; i<10; i+=2) {
+            document.write(`${i+1}. ${numbers[i]}<br>`)
+        }
+
+        document.write("<br>")
+
+        let numero
+        let numeros = []
+        for (i=0; i<10; i++) {
+            numero = Number(prompt("Enter number: "))
+            numeros.push(numero)
+        }
+
+        let search = Number(prompt("Number to search in array: "))
+        
+        document.write(numeros)
+
+        if (numeros.includes(search)) {
+            document.write("<br>" + search + " FOUND")
+        } else {
+            document.write("<br>" + search + " NOT FOUND")
+        }
+
+    </script>
+</body>
+</html>

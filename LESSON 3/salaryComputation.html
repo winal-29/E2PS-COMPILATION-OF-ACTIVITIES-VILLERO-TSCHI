@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VILLERO ABC Salary Computation</title>
+</head>
+<body>
+    <h1>ABC Salary Computation</h1>
+
+    <script>
+
+        let rate = Number(prompt("Enter rate per hour: "))
+        let hours = Number(prompt("Enter number of hours worked: ")) // in  a week
+
+        let overtimePay = 0;
+
+        if (hours>40) {
+            overtimePay = (hours-40)*rate*1.5
+            document.write(`Overtime pay: ${overtimePay.toFixed(2)}<br>`)
+            document.write(`Total salary: ${rate*40 + overtimePay}<br>`)
+        } 
+
+        document.write(`Total salary: ${rate*hours}<br>`)
+
+
+    </script>
+</body>
+</html>

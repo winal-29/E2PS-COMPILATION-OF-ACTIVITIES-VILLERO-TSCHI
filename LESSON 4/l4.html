@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VILLERO Lesson 4</title>
+</head>
+<body>
+
+
+    <script>
+
+        // 1 
+        for (i=1; i<=20; i++) {
+            document.write(i + "<br>")
+        }
+
+        // 2
+        document.write("<br>")
+        for (i=20; i>=1; i--) {
+            document.write(i + "<br>")
+        }
+
+        // 3
+        document.write("<br>")
+
+
+        let sum = 0;
+        let num
+        for (i=0; i<10; i++) {
+            num = Number(prompt(`Enter num ${i+1}: `))
+            sum += num
+        }
+
+        document.write(`Sum ${sum}<br>`)
+        document.write(`Average ${sum/10}<br>`)
+
+        // 4
+        let n = 0;
+        while (n>=0) {
+           n = Number(prompt("Enter number: "))
+        }
+
+        // 5
+
+        let lastNum = Number(prompt("Enter number to count to: "))
+        for (i=1; i<=lastNum; i++) {
+            document.write(i + "<br>")
+        }
+
+        // 6 
+
+        let positives = 0; 
+        let negatives = 0;
+        let zeroes = 0;
+        let x
+
+        for (i=0; i<20; i++) {
+            x = Number(prompt("#6. Enter number to analyse: "))
+            if (x>0) {
+                1 += positives;
+            } else if (x<0) {
+                1 += negatives; 
+            } else if (x=0) {
+                1 += zeroes
+            }
+        }
+
+        // 7 
+
+        
+    </script>
+
+
+</body>
+</html>

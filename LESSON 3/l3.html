@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VILLERO Lesson 3</title>
+</head>
+<body>
+    <script>
+
+        // 1.
+        let age = 18; 
+
+        if (age >= 18) {
+            document.write(`1. Age ${age} QUALIFIED<br>`)
+        } else {
+            document.write(`2. Age ${age} NOT QUALIFIED<br>`)
+        } 
+
+        // 2. 
+        let n = 4
+
+        if (n%2 == 0) {
+            document.write(`2. ${n} is Even<br>`)
+        } else {
+            document.write(`2. ${n} is Odd<br>`)
+        } 
+
+        // 3
+        let number = Number(prompt("3. Enter number: "))
+        if (number>0) {
+            document.write(`3. ${number} is POSITIVE<br>`)
+        } else if (number<0) {
+            document.write(`3. ${number} is NEGATIVE<br>`)
+        } else if (number==0) {
+            document.write(`3. ZERO<br>`)
+        }
+
+        // 4
+        let vowels = ['a', 'e', 'i', 'o', 'u']
+        let letter = prompt("Enter a letter: ")
+        if (vowels.includes(letter)) {
+            document.write(`4. ${letter} is a vowel.`)
+        } else {
+            document.write(`4. ${letter} is a consonant.`)
+        } 
+
+        // 5 
+        let num1 = Number(prompt("4. Enter num1: "))
+        let num2 = Number(prompt("4. Enter num2: "))
+
+        if (num1>num2) {
+            document.write(`4. Sum: ${num1 + num1}`)
+        } else {
+            document.write(`4. Product: ${num1*num2}`)
+        }
+
+        // 6
+        document.write("<h1>Score Rating</h1>")
+        let score = Number(prompt("Enter quiz score: "))
+        let items = Number(prompt("Enter quiz total items: "))
+
+        let grade = (score/items*100).toFixed(2)
+        let rating
+
+        document.write(`3. Grade: ${score} / ${items} = ${grade}%<br>`)
+        document.write(`${rating}<br>`)
+
+        if (grade <= 100 && grade >= 91) {
+            rating = "EXCELLENT"
+        } else if (grade <= 90 && grade >= 81) {
+            rating = "VERY GOOD"
+        } else if (grade <= 80 && grade >= 71) {
+            rating = "GOOD"
+        } else if (grade <= 70 && grade >= 51) {
+            rating = "FAIR"
+        } else if (grade <= 50 && grade >= 0) {
+            rating = "POOR"
+        } else {
+            rating = "OUT OF RANGE. INVALID."
+        }
+
+
+    </script>
+</body>
+</html>
